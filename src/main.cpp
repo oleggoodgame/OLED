@@ -131,7 +131,7 @@ void bombDefuse()
     tone(BUZZER_PIN, 3000, 500);
     delay(1000);
     tone(BUZZER_PIN, 3000, 500);
-
+    sec=40;
     resetInput();
     displayNumbers();
 }
